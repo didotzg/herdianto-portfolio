@@ -1,0 +1,117 @@
+HERDIANTO SUSENO
+SOFTWARE ENGINEER
+PROFESSIONAL SUMMARY
+
+Results-driven software developer with extensive hands-on experience delivering robust and scalable software solutions across multiple industries, including significant experience in the oil and gas sector.
+Specializing in Angular-based enterprise applications, real-time data visualization, and 3D visualization widgets powered by the ETP protocol, RabbitMQ, and Cassandra. Strong background in Angular, Java, .NET, and SQL, with a proven track record in R&D efforts. Known for adaptability, precision, and seamless integration into collaborative teams.
+
+CONTACT
+PHONE: +6281385736303
+EMAIL: didotzg@gmail.com
+linkedin.com/in/herdianto-suseno
+
+KEY SKILLS
+
+Software Development & Engineering:
+•	Full Stack Development
+•	Real-time Data Visualization
+•	3D Drilling Visualization
+•	Web Applications
+•	Front-End & Back-End Development
+•	Agile & Scrum Methodologies
+•	Product Lifecycle Management
+•	Cross-functional Team Collaboration
+
+Technologies & Tools:
+•	Frontend: Angular, JavaScript, TypeScript, HTML5, CSS3, ASPX.NET
+•	Backend: Node.js, Express, Java, C#, ADO.NET
+•	Databases: MySQL, SQL Server, PostgreSQL, Cassandra
+•	Real-time Data: RabbitMQ, WebSockets, ETP Protocol
+•	Version Control & CI/CD: Git, Docker, Jenkins, GitHub Actions
+•	Cloud & Containerization: Docker 
+
+API Development & Integration:
+•	RESTful APIs
+•	SOAP Web Services
+•	Microservices Architecture
+•	API Gateway Integration
+
+Project Management & Leadership:
+•	R&D & Innovation in New Technologies
+•	System Optimization & Problem Solving
+•	Agile Project Delivery & Stakeholder Management
+•	Transition from Legacy to Modern Technology Stacks
+•	Mentorship and Knowledge Sharing
+
+PROFESSIONAL EXPERIENCES
+
+Seva Integra Masagi
+Softwar Engineer / Co-Founder (System Architect, R&D Lead)
+January 2025 - Present
+After resigning from PT. Petrolink Services Indonesia, I co-founded and actively contributed to building a security surveillance technology company with several colleagues. The company delivers enterprise-grade CCTV monitoring solutions for banking clients across Indonesia, enabling centralized surveillance and secure management of distributed warehouse operations.
+I led the design and architecture of the core platform that supports real-time surveillance across multiple cities in Indonesia. The system handles live CCTV streaming, centralized video ingestion, secure archival, and retrieval of footage hosted in a Jakarta-based data center.
+Key Responsibilities & Achievements:
+•	Architected and led development of a centralized CCTV surveillance platform used by banking clients to monitor distributed warehouse facilities across Indonesia 
+•	Designed scalable, event-driven backend systems for high-throughput video ingestion, processing, and retrieval of large-scale CCTV data streams 
+•	Implemented secure, centralized video storage and archival system hosted in a Jakarta colocation data center 
+•	Designed and delivered real-time monitoring dashboards for live camera feeds, system observability, and operational health tracking 
+•	Architected backend services and microservices using Node.js and .NET 6, supporting modular and scalable system evolution 
+•	Defined and implemented CI/CD strategy and deployment automation across hybrid infrastructure, including on-premise colocation environments and Microsoft Azure cloud 
+•	Established hybrid infrastructure architecture spanning data center colocation and cloud services to ensure high availability, redundancy, and operational resilience 
+•	Led system architecture decisions with focus on scalability, security, fault tolerance, and distributed system design principles
+Technologies Used:
+•	Frontend: Angular 
+•	Backend: Node.js, .NET 6 (REST APIs & Microservices) 
+•	Databases: PostgreSQL 
+•	Messaging & Streaming: RabbitMQ 
+•	Cloud & Infrastructure: Microsoft Azure, hybrid colocation data center (Jakarta) 
+•	DevOps & CI/CD: Automated deployment pipelines, hybrid cloud/on-prem release strategy, infrastructure orchestration
+
+PT. Petrolink Services Indonesia
+Senior Software Developer / R&D Engineer
+October 2012 – March 2025
+Petrolink is an oilfield technology service company headquartered in Houston, United States, providing integrated data solutions that help oil and gas operators make better and faster decisions. The company specializes in real-time data management, visualization, and analytics to support efficient drilling operations.
+In my early years, I worked with Petrolink’s fully .NET-based solutions, including their data visualization platform built using XBAP (XAML Browser Applications). As the company moved towards modern web technologies, I took the initiative to learn new technologies and actively participated in the Energistics Transfer Protocol (ETP) research. This work facilitated the development of the next-generation data visualization solution. I was also part of the transition from .NET to Java-based technologies. I utilized tools like Angular, RabbitMQ, and Cassandra as part of the technology stack, contributing to a more scalable and flexible solution.
+Key Achievements:
+•	ETP Protocol Definition and Implementation
+Played a key role in the R&D team that defined and implemented the Energistics Transfer Protocol (ETP), which significantly improved real-time data streaming, enabling more reliable and efficient visualization.
+•	Real-time Data Visualization 
+Developed and enhanced interactive widgets within the RTV module to monitor drilling activities in real-time, including 3D visualizations, which provided clients with a comprehensive view of rig performance.
+•	Digital Well File Development
+Contributed to the continuous improvement of the DWF module, enabling clients to store and manage drilling data more effectively.
+•	Client-Specific Customizations
+Successfully implemented custom solutions for Saudi Aramco, tailoring the PetroVue solution to meet their unique requirements and improving operational workflows.
+•	Successful Technology Transition
+Took the initiative to learn and adapt to new technologies as part of the company’s transition from .NET to Java-based solutions. This involved using modern tools and frameworks such as Angular, RabbitMQ, and Cassandra for the next-generation data visualization solution.
+Technologies Used:
+•	Early Technology Stack: .NET, C#, SOAP Web Services, XBAP (XAML Browser Applications)
+•	Modern Technology Stack: JavaScript, TypeScript, Angular, Java, HTML5/CSS3, Node.js, Express, RabbitMQ, Cassandra, RESTful APIs, ETP Protocol, real-time data streaming, 3D visualization, dashboard development.
+
+PT. Switchlab Indonesia
+Team Lead
+June 2009 – September 2012
+Switchlab is an Indonesian technology company based in Jakarta and serves as a subsidiary of Vectone Mobile UK, a London-based Mobile Virtual Network Operator (MVNO). While Vectone Mobile operates across various international markets offering affordable mobile services, Switchlab focuses on providing technical development and support, particularly in the area of VoIP systems and customer-facing mobile infrastructure platforms.
+At Switchlab, I was responsible for the development and maintenance of vectonemobile.com, the company’s public-facing website. This platform enables customers to order mobile SIM cards, top-up credit, manage subscriptions, and access their personal dashboards. I handled all aspects of the site’s technical implementation — ensuring smooth, secure, and user-friendly experiences for customers across multiple countries.
+Key Achievements:
+•	End-to-End Ownership of vectonemobile.com
+Took full responsibility for maintaining and developing critical modules of the site, including SIM ordering, account login, top-up transactions, and the self-care portal, ensuring seamless performance and usability.
+•	Customer Experience Enhancements
+Improved page load times, streamlined transactional flows, and enhanced error handling — leading to a more responsive and reliable customer experience.
+•	Support for International Operations
+Delivered features and content tailored for different regional markets, aligning with Vectone Mobile’s global presence.
+Technologies Used: ASP.NET Web Forms, C#, RESTful API, SQL Server database.
+MORE EXPERIENCES
+PT. Bali Hai Brewery Indonesia (2009), as Senior Supervisor
+PT. Mintra Mandiri Informatika (2007-2009), as Lead Programmer
+PT. Solusindo Total Teknikatama (2006-2007), outsourced to ABN Amro
+PT. Softwork Solutions (2004-2006), as Developer
+PT. Indonesia Total Mandiri (2004), as Development Team Leader
+
+EDUCATION
+
+Computer Science Coursework
+Gunadarma University, Jakarta, Indonesia
+1997 – 2000
+•	Completed coursework in Software Engineering, Data Structures, and Database Management Systems.
+•	Left program in third year to pursue full-time professional opportunities.
+
