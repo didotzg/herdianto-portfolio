@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Herdianto Suseno, Software Developer.">
+  <title>Herdianto Suseno — Software Developer</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-soft: #edf2f8;
+      --text: #172033;
+      --muted: #667085;
+      --line: #e3e8f0;
+      --accent: #2864d7;
+      --accent-dark: #1749aa;
+      --shadow: 0 18px 50px rgba(25, 43, 75, .08);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(245,247,251,.88); backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(227,232,240,.8);
+    }
+    .nav { min-height: 72px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.05rem; }
+    .brand span { color: var(--accent); }
+    nav { display:flex; gap:26px; color:var(--muted); font-size:.92rem; }
+    .hero { padding: 86px 0 62px; }
+    .hero-grid { display:grid; grid-template-columns: 1.35fr .65fr; gap:48px; align-items:center; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.76rem; font-weight:800; }
+    h1 { font-size: clamp(2.8rem, 7vw, 5.3rem); line-height:.99; letter-spacing:-.065em; margin:18px 0 22px; }
+    h1 span { color:var(--accent); }
+    .intro { max-width:680px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; font-weight:700; font-size:.92rem; border:1px solid var(--line); }
+    .btn.primary { color:#fff; background:var(--accent); border-color:var(--accent); box-shadow:0 8px 20px rgba(40,100,215,.2); }
+    .btn.primary:hover { background:var(--accent-dark); color:#fff; }
+    .profile-card { background:linear-gradient(145deg,#1c4fae,#3478e8); color:#fff; border-radius:30px; padding:32px; min-height:300px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:var(--shadow); }
+    .monogram { width:76px; height:76px; display:grid; place-items:center; border:1px solid rgba(255,255,255,.45); border-radius:24px; font-size:1.8rem; font-weight:800; letter-spacing:-.06em; }
+    .profile-card h2 { font-size:1.5rem; line-height:1.2; margin:34px 0 8px; letter-spacing:-.04em; }
+    .profile-card p { color:rgba(255,255,255,.8); margin:0; }
+    .section { padding:66px 0; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:28px; }
+    .section-kicker { color:var(--accent); font-size:.75rem; text-transform:uppercase; letter-spacing:.15em; font-weight:800; }
+    h2.section-title { margin:7px 0 0; font-size:clamp(1.9rem,4vw,2.7rem); line-height:1.1; letter-spacing:-.05em; }
+    .section-note { color:var(--muted); max-width:430px; margin:0; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .panel { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:28px; box-shadow:var(--shadow); }
+    .panel p { margin:0; color:var(--muted); }
+    .fact-list { display:grid; gap:16px; }
+    .fact { display:flex; justify-content:space-between; gap:20px; border-bottom:1px solid var(--line); padding-bottom:12px; }
+    .fact:last-child { border:0; padding:0; }
+    .fact strong { font-size:.92rem; }
+    .fact span { color:var(--muted); text-align:right; font-size:.92rem; }
+    .timeline { display:grid; gap:18px; }
+    .role { display:grid; grid-template-columns:220px 1fr; gap:28px; }
+    .role-date { color:var(--accent); font-size:.88rem; font-weight:800; padding-top:4px; }
+    .role-content { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px 28px; box-shadow:var(--shadow); }
+    .role-content h3 { margin:0 0 4px; font-size:1.15rem; letter-spacing:-.025em; }
+    .role-content .company { color:var(--muted); font-size:.92rem; margin-bottom:14px; }
+    .role-content p { color:var(--muted); margin:0; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+    .tag { padding:6px 11px; border-radius:999px; background:var(--surface-soft); color:#40516b; font-size:.8rem; font-weight:650; }
+    .skills-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .skill { background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:20px 22px; }
+    .skill-top { display:flex; justify-content:space-between; gap:16px; margin-bottom:12px; font-weight:700; }
+    .skill-top span:last-child { color:var(--muted); font-size:.85rem; font-weight:600; }
+    .track { height:8px; background:#e9eef6; border-radius:99px; overflow:hidden; }
+    .fill { height:100%; background:linear-gradient(90deg,var(--accent),#65a0ff); border-radius:99px; }
+    .education { display:flex; justify-content:space-between; gap:20px; align-items:start; }
+    .education h3 { margin:0 0 5px; }
+    .education p { color:var(--muted); margin:0; }
+    .year { color:var(--accent); font-weight:800; white-space:nowrap; }
+    .contact { background:#14233f; color:#fff; border-radius:30px; padding:42px; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+    .contact h2 { font-size:clamp(1.8rem,4vw,2.8rem); letter-spacing:-.05em; line-height:1.1; margin:8px 0 10px; }
+    .contact p { color:#b9c5d8; margin:0; }
+    .contact-links { display:grid; gap:12px; text-align:right; }
+    .contact-links a { color:#fff; font-weight:700; }
+    footer { padding:28px 0 40px; color:var(--muted); font-size:.85rem; display:flex; justify-content:space-between; gap:16px; }
+    @media (max-width: 760px) {
+      .nav { min-height:64px; } nav { gap:14px; font-size:.82rem; }
+      .hero { padding:58px 0 40px; } .hero-grid,.about-grid { grid-template-columns:1fr; }
+      .profile-card { min-height:230px; } .section { padding:48px 0; }
+      .section-head { display:block; } .section-note { margin-top:12px; }
+      .role { grid-template-columns:1fr; gap:8px; } .role-date { padding-left:4px; }
+      .skills-grid { grid-template-columns:1fr; }
+      .contact { display:block; padding:30px; } .contact-links { text-align:left; margin-top:26px; }
+      footer { display:block; } footer span { display:block; margin-top:6px; }
+    }
+    @media (max-width: 430px) {
+      .wrap { width:min(100% - 28px,1120px); }
+      nav { gap:10px; } nav a:nth-child(2) { display:none; }
+      .fact { display:block; } .fact span { display:block; text-align:left; margin-top:3px; }
+      .education { display:block; } .year { display:block; margin-top:10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">HS<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Software Developer</div>
+          <h1>Herdianto<br><span>Suseno.</span></h1>
+          <p class="intro">Software developer experienced in translating business requirements into technical solutions, building and maintaining software, and contributing to data-visualization systems for the oil and gas industry.</p>
+          <div class="actions">
+            <a class="btn primary" href="#experience">Explore experience</a>
+            <a class="btn" href="mailto:didotzg@gmail.com">Get in touch</a>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <div class="monogram">HS</div>
+          <div>
+            <h2>Building software that turns complex data into useful insight.</h2>
+            <p>Development · Team collaboration · System maintenance</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Introduction</div><h2 class="section-title">About me</h2></div>
+          <p class="section-note">A career shaped by hands-on software development, product support, and collaboration with distributed teams.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>My background includes C#, ASP.NET MVC, XBAP, Java, SQL, web services (SOAP and RESTful), and Docker. I have worked on data-visualization software for drilling operations, as well as maintenance and add-on development for mobile network infrastructure products.</p>
+          </div>
+          <div class="panel fact-list">
+            <div class="fact"><strong>Primary discipline</strong><span>Software development</span></div>
+            <div class="fact"><strong>Industry exposure</strong><span>Oil &amp; gas, VoIP / mobile infrastructure</span></div>
+            <div class="fact"><strong>Collaboration</strong><span>Development teams and team leadership</span></div>
+            <div class="fact"><strong>Based in</strong><span>Indonesia</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Career</div><h2 class="section-title">Work experience</h2></div>
+          <p class="section-note">Roles and responsibilities as described in the supplied CV.</p>
+        </div>
+        <div class="timeline">
+          <article class="role">
+            <div class="role-date">October 2012 – Present<br><span style="color:var(--muted);font-weight:500">As stated in CV (2019)</span></div>
+            <div class="role-content">
+              <h3>Software Developer</h3>
+              <div class="company">PT. Petrolink Services Indonesia</div>
+              <p>Worked as part of a team developing an oilfield data-visualization system. The product visualizes oil-rig data to communicate drilling status, warnings, and drilling projections in 3D. Responsibilities included contributing to the visualization system and fixing bugs in existing product features. The CV also describes involvement in research implementing the ETP protocol to enable data streaming for drilling visualization.</p>
+              <div class="tags"><span class="tag">Data visualization</span><span class="tag">ETP protocol</span><span class="tag">Data streaming</span><span class="tag">Bug fixing</span></div>
+            </div>
+          </article>
+          <article class="role">
+            <div class="role-date">June 2009 – September 2012</div>
+            <div class="role-content">
+              <h3>Team Lead</h3>
+              <div class="company">PT. Switchlab Indonesia</div>
+              <p>Managed the development team's daily activities, including system maintenance, bug fixing, and generating add-on modules. The company description in the CV identifies Switchlab as a VoIP and mobile-infrastructure business operating in the UK, India, and Indonesia.</p>
+              <div class="tags"><span class="tag">Team leadership</span><span class="tag">System maintenance</span><span class="tag">Bug fixing</span><span class="tag">Add-on modules</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Technical toolkit</div><h2 class="section-title">Skills</h2></div>
+          <p class="section-note">The proficiency percentages below are reproduced from the 2019 CV and should be reviewed before publishing as current skill levels.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill"><div class="skill-top"><span>C#, ASP.NET MVC &amp; XBAP</span><span>75%</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>Java</span><span>75%</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>Database — SQL Server, Cassandra</span><span>50%</span></div><div class="track"><div class="fill" style="width:50%"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>AngularJS</span><span>25%</span></div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>Docker technology</span><span>25%</span></div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>Web services</span><span>SOAP &amp; RESTful</span></div><div class="track"><div class="fill" style="width:60%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Background</div><h2 class="section-title">Education</h2></div>
+        </div>
+        <div class="panel education">
+          <div>
+            <h3>Gunadarma University</h3>
+            <p>Information Technology studies. Attended for three years; did not complete the program or receive a degree.</p>
+          </div>
+          <span class="year">1997 – 2000</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <div class="section-kicker" style="color:#8fb7ff">Contact</div>
+            <h2>Let's talk about<br>software and ideas.</h2>
+            <p>Available through email or phone.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:didotzg@gmail.com">didotzg@gmail.com</a>
+            <a href="tel:+6281385736303">+62 813 8573 6303</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <strong>Herdianto Suseno</strong>
+    <span>Software Developer · Portfolio based on CV supplied (2019)</span>
+  </footer>
+</body>
+</html>
