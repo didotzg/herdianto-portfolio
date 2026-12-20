@@ -1,214 +1,541 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Herdianto Suseno, software engineer and system architect.">
-  <meta name="theme-color" content="#0B1120">
-  <title>Herdianto Suseno — Software Engineer</title>
-  <script>
-    (() => {
-      try {
-        const saved = localStorage.getItem('portfolio-theme');
-        const theme = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-        document.documentElement.dataset.theme = theme;
-      } catch (_) {
-        document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-      }
-    })();
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav-shell">
-      <a class="brand" href="#home" aria-label="Herdianto Suseno, home">HS<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
-          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
-          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"></path></svg>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio of Herdianto Suseno, software engineer and system architect."
+    />
+    <meta name="theme-color" content="#0B1120" />
+    <title>Herdianto Suseno — Software Engineer</title>
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("portfolio-theme");
+          const theme =
+            saved ||
+            (matchMedia("(prefers-color-scheme: light)").matches
+              ? "light"
+              : "dark");
+          document.documentElement.dataset.theme = theme;
+        } catch (_) {
+          document.documentElement.dataset.theme = matchMedia(
+            "(prefers-color-scheme: light)",
+          ).matches
+            ? "light"
+            : "dark";
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="#home" aria-label="Herdianto Suseno, home"
+          >HS<span>.</span></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
         </button>
-        <a class="button button-small button-outline resume-link" href="CV_Herdianto.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            title="Switch theme"
+          >
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              ></path>
+            </svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"
+              ></path>
+            </svg>
+          </button>
+          <a
+            class="button button-small button-outline resume-link"
+            href="docs/CV_Herdianto.pdf"
+            download
+            >Resume <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
 
-  <main id="main">
-    <section class="hero section" id="home" aria-labelledby="hero-title">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="status-pill"><span class="status-dot"></span> Software Engineer <span class="status-separator">/</span> System Architect</p>
-          <h1 id="hero-title">Herdianto<br><span>Suseno</span></h1>
-          <p class="hero-lede">Software developer experienced in translating business requirements into technical solutions, building and maintaining software, and contributing to data-visualization systems for the oil and gas industry.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a>
-            <a class="button button-outline" href="mailto:didotzg@gmail.com">Get in touch</a>
+    <main id="main">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="status-pill">
+              <span class="status-dot"></span> Software Engineer
+              <span class="status-separator">/</span> System Architect
+            </p>
+            <h1 id="hero-title">Herdianto<br /><span>Suseno</span></h1>
+            <p class="hero-lede">
+              Software developer experienced in translating business
+              requirements into technical solutions, building and maintaining
+              software, and contributing to data-visualization systems for the
+              oil and gas industry.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects"
+                >Explore selected work <span aria-hidden="true">↘</span></a
+              >
+              <a class="button button-outline" href="mailto:didotzg@gmail.com"
+                >Get in touch</a
+              >
+            </div>
+            <div class="social-links" aria-label="Contact and social links">
+              <a
+                href="https://www.linkedin.com/in/herdianto-suseno"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn profile"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M5.2 8.5H2.1V22h3.1V8.5ZM3.65 2A1.8 1.8 0 1 0 3.7 5.6 1.8 1.8 0 0 0 3.65 2ZM22 13.6c0-4.1-2.2-6-5.1-6-2.4 0-3.5 1.3-4.1 2.2V8.5H9.7V22h3.1v-6.7c0-1.8.3-3.5 2.6-3.5s2.4 2 2.4 3.6V22H21v-7.5c0-.3 0-.6-.1-.9Z"
+                  ></path>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a
+                href="mailto:didotzg@gmail.com"
+                aria-label="Email Herdianto Suseno"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 5h18v14H3z"></path>
+                  <path d="m3 7 9 7 9-7"></path>
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
           </div>
-          <div class="social-links" aria-label="Contact and social links">
-            <a href="https://www.linkedin.com/in/herdianto-suseno" target="_blank" rel="noopener" aria-label="LinkedIn profile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.5H2.1V22h3.1V8.5ZM3.65 2A1.8 1.8 0 1 0 3.7 5.6 1.8 1.8 0 0 0 3.65 2ZM22 13.6c0-4.1-2.2-6-5.1-6-2.4 0-3.5 1.3-4.1 2.2V8.5H9.7V22h3.1v-6.7c0-1.8.3-3.5 2.6-3.5s2.4 2 2.4 3.6V22H21v-7.5c0-.3 0-.6-.1-.9Z"></path></svg>
-              <span>LinkedIn</span>
-            </a>
-            <a href="mailto:didotzg@gmail.com" aria-label="Email Herdianto Suseno">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="m3 7 9 7 9-7"></path></svg>
-              <span>Email</span>
-            </a>
+          <aside class="hero-card card" aria-label="Professional focus">
+            <div class="hero-card-top">
+              <span class="mono-label">CURRENT FOCUS</span
+              ><span class="card-mark">HS</span>
+            </div>
+            <div>
+              <p class="hero-card-title">
+                Building software that turns complex data into useful insight.
+              </p>
+              <p class="hero-card-copy">
+                Development · Team collaboration · System maintenance
+              </p>
+            </div>
+            <div class="hero-card-bottom">
+              <span class="mono-label">BASED IN INDONESIA</span
+              ><span class="signal-bars" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">01 / INTRODUCTION</p>
+            <h2 id="about-title">About me</h2>
+            <p class="section-description">
+              I build and support software across surveillance, oilfield data,
+              and mobile services, working with teams to turn complex
+              requirements into dependable products.
+            </p>
+          </div>
+          <div class="about-grid">
+            <article class="card about-copy">
+              <p>
+                My background includes C#, ASP.NET MVC, XBAP, Java, SQL, web
+                services (SOAP and RESTful), and Docker. I have worked on
+                data-visualization software for drilling operations, as well as
+                maintenance and add-on development for mobile network
+                infrastructure products.
+              </p>
+              <div class="about-motto">
+                <span class="mono-label">APPROACH</span
+                ><strong
+                  >Development · Team collaboration · System maintenance</strong
+                >
+              </div>
+            </article>
+            <dl class="card fact-card">
+              <div class="fact">
+                <dt>Primary discipline</dt>
+                <dd>Software development</dd>
+              </div>
+              <div class="fact">
+                <dt>Industry exposure</dt>
+                <dd>Oil &amp; gas, VoIP / mobile infrastructure</dd>
+              </div>
+              <div class="fact">
+                <dt>Collaboration</dt>
+                <dd>Development teams and team leadership</dd>
+              </div>
+              <div class="fact">
+                <dt>Based in</dt>
+                <dd>Indonesia</dd>
+              </div>
+            </dl>
           </div>
         </div>
-        <aside class="hero-card card" aria-label="Professional focus">
-          <div class="hero-card-top"><span class="mono-label">CURRENT FOCUS</span><span class="card-mark">HS</span></div>
-          <div>
-            <p class="hero-card-title">Building software that turns complex data into useful insight.</p>
-            <p class="hero-card-copy">Development · Team collaboration · System maintenance</p>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="section-label">02 / SELECTED WORK</p>
+              <h2 id="projects-title">Projects &amp; platforms</h2>
+            </div>
+            <p class="section-description">
+              A selection of platforms and product areas from my work in
+              surveillance, oilfield technology, and mobile services.
+            </p>
           </div>
-          <div class="hero-card-bottom"><span class="mono-label">BASED IN INDONESIA</span><span class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        </aside>
-      </div>
-    </section>
+          <div class="project-grid">
+            <article class="project-card card project-featured">
+              <div
+                class="project-visual visual-surveillance"
+                aria-hidden="true"
+              >
+                <div class="visual-window">
+                  <span></span><span></span><span></span>
+                  <div class="camera-grid"><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="project-content">
+                <p class="mono-label">SURVEILLANCE / SYSTEM ARCHITECTURE</p>
+                <h3>Centralized CCTV Surveillance Platform</h3>
+                <p>
+                  Designed and led development of a centralized surveillance
+                  platform for banking clients, supporting live camera feeds,
+                  video ingestion, secure archival and retrieval, and
+                  operational monitoring across distributed warehouse
+                  facilities.
+                </p>
+                <div class="tag-list">
+                  <span>Angular</span><span>Node.js</span><span>.NET 6</span
+                  ><span>PostgreSQL</span><span>RabbitMQ</span
+                  ><span>Azure</span>
+                </div>
+                <a class="text-link" href="#experience-segra"
+                  >Experience details <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card card">
+              <div class="project-visual visual-drilling" aria-hidden="true">
+                <div class="depth-lines">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="rig-shape">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="visual-coordinate">RTV / ETP</span>
+              </div>
+              <div class="project-content">
+                <p class="mono-label">OILFIELD / REAL-TIME VISUALIZATION</p>
+                <h3>Real-Time Drilling Visualization</h3>
+                <p>
+                  Contributed to interactive widgets for monitoring drilling
+                  activity in real time, including 3D visualizations.
+                  Participated in ETP protocol R&amp;D to improve real-time data
+                  streaming.
+                </p>
+                <div class="tag-list">
+                  <span>Angular</span><span>Java</span><span>ETP</span
+                  ><span>RabbitMQ</span><span>Cassandra</span>
+                </div>
+                <a class="text-link" href="#experience-petrolink"
+                  >Experience details <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card card">
+              <div class="project-visual visual-wellfile" aria-hidden="true">
+                <div class="document-stack">
+                  <span></span><span></span><span></span><i></i>
+                </div>
+                <span class="visual-coordinate">DWF / DATA</span>
+              </div>
+              <div class="project-content">
+                <p class="mono-label">OILFIELD / DATA MANAGEMENT</p>
+                <h3>Digital Well File</h3>
+                <p>
+                  Contributed to ongoing improvements to the Digital Well File
+                  module, helping clients store and manage drilling data more
+                  effectively.
+                </p>
+                <div class="tag-list">
+                  <span>Oilfield data</span><span>Web applications</span
+                  ><span>Data management</span>
+                </div>
+                <a class="text-link" href="#experience-petrolink"
+                  >Experience details <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card card">
+              <div class="project-visual visual-mobile" aria-hidden="true">
+                <div class="phone-shape">
+                  <div class="phone-screen">
+                    <span></span><span></span><span></span><i></i>
+                  </div>
+                </div>
+                <span class="visual-coordinate">CUSTOMER PORTAL</span>
+              </div>
+              <div class="project-content">
+                <p class="mono-label">MOBILE / CUSTOMER EXPERIENCE</p>
+                <h3>Vectone Mobile Website</h3>
+                <p>
+                  Led development and maintenance of customer-facing features
+                  for SIM ordering, account login, top-up transactions, and the
+                  self-care portal, serving users across international markets.
+                </p>
+                <div class="tag-list">
+                  <span>ASP.NET Web Forms</span><span>C#</span
+                  ><span>REST API</span><span>SQL Server</span>
+                </div>
+                <a class="text-link" href="#experience-switchlab"
+                  >Experience details <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">01 / INTRODUCTION</p>
-          <h2 id="about-title">About me</h2>
-          <p class="section-description">I build and support software across surveillance, oilfield data, and mobile services, working with teams to turn complex requirements into dependable products.</p>
+      <section
+        class="section"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="section-label">03 / CAREER</p>
+              <h2 id="experience-title">Work experience</h2>
+            </div>
+            <p class="section-description">
+              From customer-facing mobile platforms to real-time drilling
+              visualization and centralized CCTV systems, my work has spanned
+              product development, R&amp;D, and system architecture.
+            </p>
+          </div>
+          <div class="timeline">
+            <article class="experience-item" id="experience-segra">
+              <div class="experience-date">JAN 2025 — PRESENT</div>
+              <div class="experience-content card">
+                <h3>
+                  Software Engineer / Co-Founder (System Architect, R&amp;D
+                  Lead)
+                </h3>
+                <p class="company-name">PT. Sinergi Garda Nusantara</p>
+                <p>
+                  Co-founded a security surveillance technology company
+                  delivering centralized CCTV monitoring solutions for banking
+                  clients across Indonesia. Led architecture and development of
+                  a platform for live camera streaming, video ingestion, secure
+                  archival and retrieval, and operational monitoring across
+                  distributed warehouse facilities.
+                </p>
+                <div class="tag-list">
+                  <span>System architecture</span><span>Angular</span
+                  ><span>Node.js</span><span>.NET 6</span><span>PostgreSQL</span
+                  ><span>RabbitMQ</span
+                  ><span>Azure &amp; hybrid infrastructure</span>
+                </div>
+              </div>
+            </article>
+            <article class="experience-item" id="experience-petrolink">
+              <div class="experience-date">OCT 2012 — MAR 2025</div>
+              <div class="experience-content card">
+                <h3>Senior Software Developer / R&amp;D Engineer</h3>
+                <p class="company-name">PT. Petrolink Services Indonesia</p>
+                <p>
+                  Contributed to oilfield data products through the transition
+                  from .NET and XBAP applications to modern web and Java-based
+                  solutions. Participated in R&amp;D defining and implementing
+                  the Energistics Transfer Protocol (ETP), built real-time
+                  drilling widgets including 3D visualizations, improved the
+                  Digital Well File module, and delivered PetroVue
+                  customizations for Saudi Aramco.
+                </p>
+                <div class="tag-list">
+                  <span>ETP protocol</span><span>Real-time data</span
+                  ><span>3D visualization</span><span>Angular</span
+                  ><span>Java</span><span>RabbitMQ</span><span>Cassandra</span>
+                </div>
+              </div>
+            </article>
+            <article class="experience-item" id="experience-switchlab">
+              <div class="experience-date">JUN 2009 — SEP 2012</div>
+              <div class="experience-content card">
+                <h3>Team Lead</h3>
+                <p class="company-name">PT. Switchlab Indonesia</p>
+                <p>
+                  Led development and maintenance of vectonemobile.com,
+                  including SIM ordering, account login, top-up transactions,
+                  and the customer self-care portal. Improved performance,
+                  transaction flows, and error handling for international
+                  markets.
+                </p>
+                <div class="tag-list">
+                  <span>Team leadership</span><span>ASP.NET Web Forms</span
+                  ><span>C#</span><span>REST API</span><span>SQL Server</span>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="about-grid">
-          <article class="card about-copy">
-            <p>My background includes C#, ASP.NET MVC, XBAP, Java, SQL, web services (SOAP and RESTful), and Docker. I have worked on data-visualization software for drilling operations, as well as maintenance and add-on development for mobile network infrastructure products.</p>
-            <div class="about-motto"><span class="mono-label">APPROACH</span><strong>Development · Team collaboration · System maintenance</strong></div>
-          </article>
-          <dl class="card fact-card">
-            <div class="fact"><dt>Primary discipline</dt><dd>Software development</dd></div>
-            <div class="fact"><dt>Industry exposure</dt><dd>Oil &amp; gas, VoIP / mobile infrastructure</dd></div>
-            <div class="fact"><dt>Collaboration</dt><dd>Development teams and team leadership</dd></div>
-            <div class="fact"><dt>Based in</dt><dd>Indonesia</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-heading section-heading-row">
-          <div><p class="section-label">02 / SELECTED WORK</p><h2 id="projects-title">Projects &amp; platforms</h2></div>
-          <p class="section-description">A selection of platforms and product areas from my work in surveillance, oilfield technology, and mobile services.</p>
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="section-label">04 / TECHNICAL TOOLKIT</p>
+              <h2 id="skills-title">Skills</h2>
+            </div>
+            <p class="section-description">
+              My toolkit spans web development, backend services, databases, and
+              real-time data systems, including Angular, Java, .NET, RabbitMQ,
+              and Cassandra.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-group card">
+              <h3>Application development</h3>
+              <div class="tag-list">
+                <span>C#, ASP.NET MVC &amp; XBAP · 75%</span
+                ><span>Java · 75%</span>
+              </div>
+            </article>
+            <article class="skill-group card">
+              <h3>Data &amp; databases</h3>
+              <div class="tag-list">
+                <span>Database — SQL Server, Cassandra · 50%</span>
+              </div>
+            </article>
+            <article class="skill-group card">
+              <h3>Web &amp; APIs</h3>
+              <div class="tag-list">
+                <span>AngularJS · 25%</span
+                ><span>Web services — SOAP &amp; RESTful · 60%</span>
+              </div>
+            </article>
+            <article class="skill-group card">
+              <h3>Infrastructure</h3>
+              <div class="tag-list"><span>Docker technology · 25%</span></div>
+            </article>
+          </div>
         </div>
-        <div class="project-grid">
-          <article class="project-card card project-featured">
-            <div class="project-visual visual-surveillance" aria-hidden="true"><div class="visual-window"><span></span><span></span><span></span><div class="camera-grid"><i></i><i></i><i></i><i></i></div></div></div>
-            <div class="project-content"><p class="mono-label">SURVEILLANCE / SYSTEM ARCHITECTURE</p><h3>Centralized CCTV Surveillance Platform</h3><p>Designed and led development of a centralized surveillance platform for banking clients, supporting live camera feeds, video ingestion, secure archival and retrieval, and operational monitoring across distributed warehouse facilities.</p><div class="tag-list"><span>Angular</span><span>Node.js</span><span>.NET 6</span><span>PostgreSQL</span><span>RabbitMQ</span><span>Azure</span></div><a class="text-link" href="#experience-segra">Experience details <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="project-card card">
-            <div class="project-visual visual-drilling" aria-hidden="true"><div class="depth-lines"><i></i><i></i><i></i><i></i><i></i></div><div class="rig-shape"><span></span><span></span><span></span></div><span class="visual-coordinate">RTV / ETP</span></div>
-            <div class="project-content"><p class="mono-label">OILFIELD / REAL-TIME VISUALIZATION</p><h3>Real-Time Drilling Visualization</h3><p>Contributed to interactive widgets for monitoring drilling activity in real time, including 3D visualizations. Participated in ETP protocol R&amp;D to improve real-time data streaming.</p><div class="tag-list"><span>Angular</span><span>Java</span><span>ETP</span><span>RabbitMQ</span><span>Cassandra</span></div><a class="text-link" href="#experience-petrolink">Experience details <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="project-card card">
-            <div class="project-visual visual-wellfile" aria-hidden="true"><div class="document-stack"><span></span><span></span><span></span><i></i></div><span class="visual-coordinate">DWF / DATA</span></div>
-            <div class="project-content"><p class="mono-label">OILFIELD / DATA MANAGEMENT</p><h3>Digital Well File</h3><p>Contributed to ongoing improvements to the Digital Well File module, helping clients store and manage drilling data more effectively.</p><div class="tag-list"><span>Oilfield data</span><span>Web applications</span><span>Data management</span></div><a class="text-link" href="#experience-petrolink">Experience details <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="project-card card">
-            <div class="project-visual visual-mobile" aria-hidden="true"><div class="phone-shape"><div class="phone-screen"><span></span><span></span><span></span><i></i></div></div><span class="visual-coordinate">CUSTOMER PORTAL</span></div>
-            <div class="project-content"><p class="mono-label">MOBILE / CUSTOMER EXPERIENCE</p><h3>Vectone Mobile Website</h3><p>Led development and maintenance of customer-facing features for SIM ordering, account login, top-up transactions, and the self-care portal, serving users across international markets.</p><div class="tag-list"><span>ASP.NET Web Forms</span><span>C#</span><span>REST API</span><span>SQL Server</span></div><a class="text-link" href="#experience-switchlab">Experience details <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-heading section-heading-row">
-          <div><p class="section-label">03 / CAREER</p><h2 id="experience-title">Work experience</h2></div>
-          <p class="section-description">From customer-facing mobile platforms to real-time drilling visualization and centralized CCTV systems, my work has spanned product development, R&amp;D, and system architecture.</p>
+      <section
+        class="section contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <div class="contact-card card">
+            <div>
+              <p class="section-label">05 / CONTACT</p>
+              <h2 id="contact-title">
+                Let's talk about<br />software and ideas.
+              </h2>
+              <p>Available through email or phone.</p>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:didotzg@gmail.com">didotzg@gmail.com</a
+              ><a href="tel:+6281385736303">+62 813 8573 6303</a
+              ><a
+                href="https://www.linkedin.com/in/herdianto-suseno"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn profile <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
         </div>
-        <div class="timeline">
-          <article class="experience-item" id="experience-segra">
-            <div class="experience-date">JAN 2025 — PRESENT</div>
-            <div class="experience-content card"><h3>Software Engineer / Co-Founder (System Architect, R&amp;D Lead)</h3><p class="company-name">PT. Sinergi Garda Nusantara</p><p>Co-founded a security surveillance technology company delivering centralized CCTV monitoring solutions for banking clients across Indonesia. Led architecture and development of a platform for live camera streaming, video ingestion, secure archival and retrieval, and operational monitoring across distributed warehouse facilities.</p><div class="tag-list"><span>System architecture</span><span>Angular</span><span>Node.js</span><span>.NET 6</span><span>PostgreSQL</span><span>RabbitMQ</span><span>Azure &amp; hybrid infrastructure</span></div></div>
-          </article>
-          <article class="experience-item" id="experience-petrolink">
-            <div class="experience-date">OCT 2012 — MAR 2025</div>
-            <div class="experience-content card"><h3>Senior Software Developer / R&amp;D Engineer</h3><p class="company-name">PT. Petrolink Services Indonesia</p><p>Contributed to oilfield data products through the transition from .NET and XBAP applications to modern web and Java-based solutions. Participated in R&amp;D defining and implementing the Energistics Transfer Protocol (ETP), built real-time drilling widgets including 3D visualizations, improved the Digital Well File module, and delivered PetroVue customizations for Saudi Aramco.</p><div class="tag-list"><span>ETP protocol</span><span>Real-time data</span><span>3D visualization</span><span>Angular</span><span>Java</span><span>RabbitMQ</span><span>Cassandra</span></div></div>
-          </article>
-          <article class="experience-item" id="experience-switchlab">
-            <div class="experience-date">JUN 2009 — SEP 2012</div>
-            <div class="experience-content card"><h3>Team Lead</h3><p class="company-name">PT. Switchlab Indonesia</p><p>Led development and maintenance of vectonemobile.com, including SIM ordering, account login, top-up transactions, and the customer self-care portal. Improved performance, transaction flows, and error handling for international markets.</p><div class="tag-list"><span>Team leadership</span><span>ASP.NET Web Forms</span><span>C#</span><span>REST API</span><span>SQL Server</span></div></div>
-          </article>
-          <!-- <article class="experience-item compact-experience"><div class="experience-date">2009</div><div class="experience-content card"><h3>Senior Supervisor</h3><p class="company-name">PT. Bali Hai Brewery Indonesia</p></div></article>
-          <article class="experience-item compact-experience"><div class="experience-date">2007 — 2009</div><div class="experience-content card"><h3>Lead Programmer</h3><p class="company-name">PT. Mintra Mandiri Informatika</p></div></article>
-          <article class="experience-item compact-experience"><div class="experience-date">2006 — 2007</div><div class="experience-content card"><h3>Software Developer</h3><p class="company-name">PT. Solusindo Total Teknikatama</p><p>Outsourced to ABN Amro.</p></div></article>
-          <article class="experience-item compact-experience"><div class="experience-date">2004 — 2006</div><div class="experience-content card"><h3>Developer</h3><p class="company-name">PT. Softwork Solutions</p></div></article>
-          <article class="experience-item compact-experience"><div class="experience-date">2004</div><div class="experience-content card"><h3>Development Team Leader</h3><p class="company-name">PT. Indonesia Total Mandiri</p></div></article> -->
-        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <strong>Herdianto Suseno</strong
+        ><span
+          >Engineering reliable systems, from real-time data to distributed
+          platforms.</span
+        >
       </div>
-    </section>
+    </footer>
+    <script>
+      const root = document.documentElement;
+      const themeButton = document.querySelector(".theme-toggle");
+      const menuButton = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector(".site-nav");
 
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <div class="section-heading section-heading-row"><div><p class="section-label">04 / TECHNICAL TOOLKIT</p><h2 id="skills-title">Skills</h2></div><p class="section-description">My toolkit spans web development, backend services, databases, and real-time data systems, including Angular, Java, .NET, RabbitMQ, and Cassandra.</p></div>
-        <div class="skills-grid">
-          <article class="skill-group card"><h3>Application development</h3><div class="tag-list"><span>C#, ASP.NET MVC &amp; XBAP · 75%</span><span>Java · 75%</span></div></article>
-          <article class="skill-group card"><h3>Data &amp; databases</h3><div class="tag-list"><span>Database — SQL Server, Cassandra · 50%</span></div></article>
-          <article class="skill-group card"><h3>Web &amp; APIs</h3><div class="tag-list"><span>AngularJS · 25%</span><span>Web services — SOAP &amp; RESTful · 60%</span></div></article>
-          <article class="skill-group card"><h3>Infrastructure</h3><div class="tag-list"><span>Docker technology · 25%</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact-card card">
-          <div><p class="section-label">05 / CONTACT</p><h2 id="contact-title">Let's talk about<br>software and ideas.</h2><p>Available through email or phone.</p></div>
-          <div class="contact-links"><a href="mailto:didotzg@gmail.com">didotzg@gmail.com</a><a href="tel:+6281385736303">+62 813 8573 6303</a><a href="https://www.linkedin.com/in/herdianto-suseno" target="_blank" rel="noopener">LinkedIn profile <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-inner"><strong>Herdianto Suseno</strong><span>Engineering reliable systems, from real-time data to distributed platforms.</span></div></footer>
-  <script>
-    const root = document.documentElement;
-    const themeButton = document.querySelector('.theme-toggle');
-    const menuButton = document.querySelector('.menu-toggle');
-    const navigation = document.querySelector('.site-nav');
-
-    const updateThemeButton = () => {
-      const light = root.dataset.theme === 'light';
-      themeButton.setAttribute('aria-label', `Switch to ${light ? 'dark' : 'light'} theme`);
-      themeButton.setAttribute('aria-pressed', String(light));
-    };
-    updateThemeButton();
-    themeButton.addEventListener('click', () => {
-      const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-      root.dataset.theme = next;
-      try { localStorage.setItem('portfolio-theme', next); } catch (_) {}
+      const updateThemeButton = () => {
+        const light = root.dataset.theme === "light";
+        themeButton.setAttribute(
+          "aria-label",
+          `Switch to ${light ? "dark" : "light"} theme`,
+        );
+        themeButton.setAttribute("aria-pressed", String(light));
+      };
       updateThemeButton();
-    });
+      themeButton.addEventListener("click", () => {
+        const next = root.dataset.theme === "light" ? "dark" : "light";
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem("portfolio-theme", next);
+        } catch (_) {}
+        updateThemeButton();
+      });
 
-    menuButton.addEventListener('click', () => {
-      const open = menuButton.getAttribute('aria-expanded') !== 'true';
-      menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
-      navigation.classList.toggle('is-open', open);
-    });
-    navigation.addEventListener('click', event => {
-      if (event.target.closest('a')) {
-        menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.setAttribute('aria-label', 'Open navigation menu');
-        navigation.classList.remove('is-open');
-      }
-    });
-  </script>
-</body>
+      menuButton.addEventListener("click", () => {
+        const open = menuButton.getAttribute("aria-expanded") !== "true";
+        menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute(
+          "aria-label",
+          open ? "Close navigation menu" : "Open navigation menu",
+        );
+        navigation.classList.toggle("is-open", open);
+      });
+      navigation.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Open navigation menu");
+          navigation.classList.remove("is-open");
+        }
+      });
+    </script>
+  </body>
 </html>
